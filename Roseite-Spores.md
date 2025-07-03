@@ -31,6 +31,6 @@ Roseite Crystals can be used to craft a Glass Bottle for use in spore experiment
 
 ![BAskQWrDDq](https://github.com/user-attachments/assets/9e16f9fe-4dad-4b1f-abe9-401b79ab9ba2)
 
-Roseite Crystals can be used in place of Nether Quartz to craft redstone components including Redstone Comparators, Daylight Detectors, and Observers.
+Roseite Crystals can be used in place of Nether Quartz in crafting recipes including Redstone Comparators, Daylight Detectors, Observers, Diorite, and Granite.
 
 ![java_cAXAdnSYsh](https://github.com/user-attachments/assets/9ebbd0e9-f2c7-4f17-885e-4aebd0713cf7)

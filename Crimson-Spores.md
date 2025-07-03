@@ -26,4 +26,8 @@ When broken, Crimson spore growth blocks drop **Crimson Spines**. This item can 
 
 ![YLa6ViM60P](https://github.com/user-attachments/assets/ff11366e-f573-4bfa-93fe-c954f4d98f07)
 
+Crimson Spines can also be crafted into Crimson Growth blocks.
+
+[[/images/recipe/crimson_growth.png|Crimson Growth Recipe]]
+
 

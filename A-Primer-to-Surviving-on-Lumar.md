@@ -123,20 +123,18 @@ If spores are not provided with sufficient water on their first reaction, the sp
 
 ### Challenges
 
-Need some milestones? There are no mod advancements implemented yet, but the following bucket list can help you explore the reaches of the mod (in no particular order):
+Need some milestones? Try going for the mod's advancements which can be found in the Cosmere tab of the advancements menu! These include:
 
 * [ ] Make a full set of Steel Armor
-* [ ] Raid a shipwreck and find the sprouter's chest
+* [ ] Loot a shipwreck
 * [ ] Craft a Silver-Lined Boat
-* [ ] Craft a Silver Block
 * [ ] Obtain a Magma Vent
 * [ ] Find a Saltstone Island and gather salt
 * [ ] Reach a lunagree
 * [ ] Collect a bucket of all 6 spore types
-* [ ] Make infinite pools of all 6 spores
 * [ ] Craft a spore cannonball
 * [ ] Find a rainline on a map
-* [ ] Summon a Midnight Creature
+* [ ] Bond with a Midnight Creature
 * [ ] Obtain Silk Touch and gather spore growth blocks
 * [ ] Find a rare forest biome in the mountains
 
