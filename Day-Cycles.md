@@ -1,0 +1,3 @@
+All Cosmere worlds follow their own day-night cycles which are entirely independent from the Overworld. Sleeping in the Overworld will pass time forward in the Overworld, while it will not affect time on other worlds.
+
+Lumar's day-night cycle is **40 minutes long** compared to Minecraft's normal 20 minutes. This lengthens each day to create a sense of scale, and provide more time in daylight while nights can be slept through.
