@@ -6,6 +6,7 @@
 * Wood is an extraordinarily valuable resource early-game, use it wisely!
 * Finding a shipwreck and (carefully) extracting valuable loot from the supply chest, captain's chest, and sprouter's chest can be an excellent way to acquire new resources.
 * To get started with your spore experiments, you'll likely want to collect a bucket of every spore type.
+* Without a bonus chest, traversing between different islands will be difficult. Use dirt, grow spores and craft them into blocks, or worst case brace yourself to walk onto the spores during a stilling!
 
 ## Spore Reactions
 
@@ -17,7 +18,7 @@ Aether spores **rapidly grow** into different elements upon contact with liquid.
 
 The spore seas which dominate the planet are full of these dangerous spores, which can also be bottled and bucketed. Almost any contact with spores can kick up **spore particles** into the air, which can trigger reactions of their own.
 
-Although most Minecraft mobs don't have a mouth or nose, any spores that get up to your **eye level** can trigger a reaction. This can be rather harmful or instantly deadly depending on the type of spore, and is best avoided at all costs. Fast movement near spore blocks can kick up particles and result in quick deaths for those who are careless. It is technically possible (though incredibly risky) to swim in the spore oceans, as they are not deadly unless they (or their particles) reach eye level.
+Although most Minecraft mobs don't have a mouth or nose, any spores that get up to your **eye level** can trigger a reaction. This can be rather harmful or instantly deadly depending on the type of spore, and is best avoided at all costs. Fast movement near spore blocks can kick up particles and result in quick deaths for those who are careless. It is technically possible (though incredibly risky) to swim in the spore oceans, as they are not deadly unless they (or their particles) reach eye level. Generally, walking or sneaking on spores will be safe.
 
 ### Dealing with Spores
 
@@ -123,7 +124,7 @@ If spores are not provided with sufficient water on their first reaction, the sp
 
 ### Challenges
 
-Need some milestones? Try going for the mod's advancements which can be found in the Cosmere tab of the advancements menu! These include:
+Need some milestones? Try some of the mod's advancements which can be found in the Cosmere tab of the advancements menu! These include:
 
 * [ ] Make a full set of Steel Armor
 * [ ] Loot a shipwreck
@@ -137,5 +138,6 @@ Need some milestones? Try going for the mod's advancements which can be found in
 * [ ] Bond with a Midnight Creature
 * [ ] Obtain Silk Touch and gather spore growth blocks
 * [ ] Find a rare forest biome in the mountains
+* And more!
 
 

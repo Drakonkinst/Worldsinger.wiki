@@ -23,6 +23,8 @@ If killed by Verdant Spores, mobs turn into a small tree of Verdant Vine Snares 
 
 When broken, Verdant spore growth blocks drop **Verdant Vines**. These items are edible as an emergency snack, though they are not very nutritious. In addition, they can be used to add a **fuse** to Spore [cannonballs](Cannonballs), making them detonate after a certain delay.
 
+Verdant Vines can be composted, with a 30% chance to add a layer of compost.
+
 Verdant Vines can also be crafted into Verdant Vine Blocks.
 
 [[/images/recipe/verdant_vine_block.png|Verdant Vine Block Recipe]]

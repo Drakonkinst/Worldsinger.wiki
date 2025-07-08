@@ -9,7 +9,7 @@ The player's thirst meter is located above their hunger meter, consisting of 10 
 
 ### Dehydration
 
-Like hunger, thirst drains over time. However, there is no saturation value for thirst, which means it decays at a steady rate slightly faster than hunger. Thirst stops draining naturally at **6 droplets**, where they will suffer no ill effects. Using thirst for magical means, or eating dehydrating foods, can cause Thirst to drop below this value.
+Like hunger, thirst drains over time. However, there is no saturation value for thirst, which means it decays at a steady rate slightly faster than hunger. Thirst stops draining naturally at **5 droplets**, where they will suffer no ill effects. Using thirst for magical means, or eating dehydrating foods, can cause Thirst to drop below this value.
 
 When below **3 droplets**, the effects of dehydration start to appear. The player receives Mining Fatigue I and Weakness I while dehydrated. At 0 thirst the player begins to take damage similar to if they were starving. This reduces the player's health to a certain amount based on difficulty level (10 health on Normal, 1 health on Medium, lethal on Hard).
 
