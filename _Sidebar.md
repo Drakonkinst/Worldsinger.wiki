@@ -36,7 +36,7 @@
 
 * [Silver-Lined Boat](Silver‐Lined-Boat)
 * [[Silver Knife]]
-* [Silver-Lined Axes](https://github.com/Drakonkinst/Worldsinger/wiki/Silver%E2%80%90Lined-Axe)
+* [Silver-Lined Tools](https://github.com/Drakonkinst/Worldsinger/wiki/Silver%E2%80%90Lined-Tools)
 * [[Cannonballs]]
 * [[Firestarters]]
 
