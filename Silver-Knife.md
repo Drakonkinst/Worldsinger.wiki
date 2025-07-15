@@ -4,7 +4,7 @@ A **Silver Knife** is a tool crafted from [[Silver]]. Silver Knives are useful o
 
 They are crafted with a Stick and Silver Ingot.
 
-![eSOiUvslfo](https://github.com/user-attachments/assets/36d45acc-0dc0-4a43-8962-6c6687196c10)
+[[/images/recipe/silver_knife.png|Silver Knife Recipe]]
 
 ## Usage
 

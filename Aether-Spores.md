@@ -54,10 +54,10 @@ Spore growth blocks can be obtained directly by using Silk Touch tools. Like Lea
 
 Spore growth blocks naturally decay over time, which represents them returning to the spore seas. They decay at a different speed, subject to a number of conditions:
 
-* They decay quickest on Lumar, when the seethe is active.
+* They decay the quickest on Lumar, when the seethe is active.
 * They decay slowly on other dimensions or when the seethe is inactive.
 * They decay even more slowly if not visible to the sky or not above a fluid.
-* Growth blocks will never decay if it raining on the block or it is placed by a player (must be naturally generated).
+* Growth blocks will never decay if it is raining on the block or placed by a player (must be naturally generated).
 
 ### Growth Potential
 

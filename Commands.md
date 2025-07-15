@@ -1,5 +1,24 @@
 *This page is for Minecraft [console commands](https://minecraft.wiki/w/Commands) introduced by Worldsinger. Not to be confused with [Commands](https://coppermind.net/wiki/Command) in the Cosmere.*
 
+All commands require admin permissions to run.
+
+## `/worldhop`
+
+Used to teleport between different planets (currently only Lumar and the Overworld). The player
+always teleports to the global world spawn for that world.
+
+* `/worldhop`: Displays the worldhop dialog.
+* `/worldhop <planet>`: Teleports directly to that planet.
+
+## `/resetorigin`
+
+Used to reset a player's planet of origin, allowing them to choose a new world the next time they log in.
+This is a soft reset that does not reset any other player data. You can also delete the player's entry
+in the `playerdata` folder to fully reset them.
+
+* `/resetorigin <targets>`: Resets the origin of the target player(s).
+
+
 ## `/seethe`
 
 Used to modify the seethe timer on Lumar, which can start or stop stillings. Has no effect on other worlds.

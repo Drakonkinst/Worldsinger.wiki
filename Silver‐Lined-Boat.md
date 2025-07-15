@@ -7,3 +7,4 @@ While it has silver, it will kill harmful spore particles as well as Spore Sea B
 Silver Ingots can be applied to boats either by crafting them together (each Silver Ingot must be in its own slot, due to crafting mechanics), or interacting with the boat when it is placed. Each Silver Ingot repairs its durability by **25%** of its total value, which means players must repair the silver lining of their Boats over time. Silver can last for a long time without degrading.
 
 ![2mtL179ZfO](https://github.com/user-attachments/assets/037bc67a-f8e6-49fc-b0a2-45ad5802fd9a)
+[[/images/recipe/silver_lined_boat.png|Silver-Lined Boat]]

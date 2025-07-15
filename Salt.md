@@ -12,7 +12,7 @@ While Salt is usually unhealthy to eat, it also **cures** the player of any Aeth
 
 Crafting some food items (meats, stews, and fruits) with Salt makes them Salted. This drains 1 Thirst when eating the food, but grants +2 additional Hunger.
 
-![n65ze1tIJu](https://github.com/user-attachments/assets/0e4ed39d-f4ae-4092-8172-929e950623f6)
+[[/images/recipe/salted_cooked_chicken.png|Salted Cooked Chicken Recipe]]
 
 ### Crafting
 

@@ -9,9 +9,9 @@ The player's thirst meter is located above their hunger meter, consisting of 10 
 
 ### Dehydration
 
-Like hunger, thirst drains over time. However, there is no saturation value for thirst, which means it decays at a steady rate slightly faster than hunger. Thirst stops draining naturally at 3 droplets, where they will suffer no ill effects. Using thirst for magical means, or eating dehydrating foods, can cause Thirst to drop below this value.
+Like hunger, thirst drains over time. However, there is no saturation value for thirst, which means it decays at a steady rate slightly faster than hunger. Thirst stops draining naturally at **5 droplets**, where they will suffer no ill effects. Using thirst for magical means, or eating dehydrating foods, can cause Thirst to drop below this value.
 
-When below 3 droplets, the effects of dehydration start to appear. The player receives Mining Fatigue I and Weakness I while dehydrated. At 0 thirst the player begins to take damage similar to if they were starving. This reduces the player's health to a certain amount based on difficulty level (10 health on Normal, 1 health on Medium, lethal on Hard).
+When below **3 droplets**, the effects of dehydration start to appear. The player receives Mining Fatigue I and Weakness I while dehydrated. At 0 thirst the player begins to take damage similar to if they were starving. This reduces the player's health to a certain amount based on difficulty level (10 health on Normal, 1 health on Medium, lethal on Hard).
 
 ### Replenishing Thirst
 
@@ -23,6 +23,8 @@ Some foods are salty or poisonous, and will increase thirst (depleting droplets)
 
 * Spider Eyes and Pufferfish always apply the Thirst status effect when eaten.
 * Poisonous Potato and Rotten Flesh have a 20% chance to apply the Thirst status effect when eaten.
+
+Some food can be combined with Salt to become Salted Food. Salted food is more nutritious, but will drain 1 additional thirst.
 
 ### Consumables that Affect Thirst
 
@@ -58,6 +60,6 @@ Some foods are salty or poisonous, and will increase thirst (depleting droplets)
 >
 > Most Thirst mods exist to provide additional survival challenge, which can become annoying to players who do not another seemingly redundant meter to manage. Unlike other Thirst mods, this Thirst system is not designed to add any extra difficulty, challenge, or realism to the game.
 >
-> However, several magic systems in the Cosmere including Aethers and Sand Mastery rely on water to fuel their magic. Therefore, this system is designed to be as **unobtrusive** as possible: outside of these magic systems, players should never need to interact with the Thirst system (or even be aware of it).
+> However, several magic systems in the Cosmere including Aethers and Sand Mastery rely on water to fuel their magic. Therefore, this system is designed to be as **unobtrusive** and **non-annoying** as possible: outside of these magic systems, players should never need to interact with the Thirst system (or even be aware of it).
 >
 > Options may be added in the future to determine when the Thirst meter is visible, as it may be helpful to check on occasion. In addition, we may provide the option in the future to toggle off this system in favor of another mod's Thirst system (for players who do want the challenge), and allow other Thirst mods to be used as fuel for water-based magics.
